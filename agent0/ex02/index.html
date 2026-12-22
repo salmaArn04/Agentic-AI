@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>When AI Becomes a Tutor: Are Graduate Coders Learning to Think or to Click?</p>
+        <br>
+        <p>**Intro:**</p>
+        <p>A fresh‑out‑of‑college programmer has turned to a suite of AI assistants not as shortcut generators, but as interactive study guides—dissecting concepts, deconstructing problems, and juxtaposing multiple explanations. This self‑directed experiment spotlights a growing tension in higher‑ed tech curricula: does the constant presence of intelligent code‑helpers cultivate deeper, independent reasoning, or does it tether learners to a digital crutch? The answer may hinge on how students balance the allure of instant insight with the discipline of grappling with ambiguity on their own.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title:**</p>
+            <p>When AI Becomes a Study Partner: How One Graduate Is Redefining Independent Learning</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>A recent university graduate has turned to multiple AI tools not as shortcut generators, but as interactive tutors for programming concepts. By using the technology to dissect problems, compare explanations, and explore alternative solutions, the learner is testing the limits of AI‑assisted education.</p>
+            <br>
+            <p>**Body**</p>
+            <br>
+            <p>The graduate’s approach treats AI as a mirror for understanding rather than a crutch for answers. Each query is framed to reveal the underlying logic of a concept, prompting the tool to break down complex ideas into digestible steps. This method forces the learner to engage with the material actively, turning a passive response into a dialogue that highlights why a solution works.</p>
+            <br>
+            <p>Using several AI tools side by side adds a layer of critical comparison. When one system frames an algorithm one way and another offers a different perspective, the learner can spot nuances and reconcile conflicting explanations. The process cultivates a habit of cross‑checking information, a skill traditionally cultivated through textbooks and peer discussion, now amplified by instant, varied feedback.</p>
+            <br>
+            <p>The experience also surfaces a broader pedagogical question: does reliance on AI nurture autonomy or foster dependency? On one hand, the learner’s deliberate choice to avoid ready‑made code demonstrates a commitment to self‑directed study. On the other, the convenience of instant clarification could tempt students to skip the mental effort required to troubleshoot on their own. The balance hinges on how the tools are framed—whether as scaffolding that fades as competence grows, or as a permanent shortcut.</p>
+            <br>
+            <p>Educators watching this experiment note that the key may lie in setting expectations around the role of AI. If students are encouraged to treat the output as a starting point for deeper inquiry, the technology can reinforce independent reasoning. Conversely, unchecked reliance risks eroding the very problem‑solving muscles that programming education aims to develop.</p>
+            <br>
+            <p>"Getting the right answer is useful, but understanding why it's right is what actually helps me learn."</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**When “Learning” Becomes a Multi‑Tool Subscription Service**</p>
+            <br>
+            <p>The graduate, freshly armed with a degree and a naïve optimism about programming, has decided to enlist a small army of AI assistants to shepherd the learning process. Rather than delegating the heavy lifting of code generation, the learner treats the bots as perpetual tutors, dissecting concepts and weighing competing explanations.</p>
+            <br>
+            <p>In practice, the graduate feeds the same problem to several AI tools, then sits back and watches the digital chorus of slightly different breakdowns. The goal is to “understand programming concepts, break down complex problems, and explore different solutions,” a mission statement that sounds suspiciously like a modern‑day version of a book club where every member is a chatbot.</p>
+            <br>
+            <p>The approach raises the classic paradox of the 21st‑century classroom: does the convenience of instant, multi‑angled insight cultivate genuine curiosity, or does it simply replace the learner’s own mental gymnastics with a polite, algorithmic applause? The graduate’s method suggests a belief that juxtaposing AI explanations will somehow forge an independent mind—yet the very act of relying on a fleet of digital advisors may be the newest form of academic scaffolding.</p>
+            <br>
+            <p>Critics might argue that the learner is merely swapping one dependency for another, trading textbooks for API calls. Proponents, however, will point out that the graduate’s habit of cross‑checking AI output is a sophisticated version of peer review, albeit with fewer coffee breaks and more silicon. The underlying question remains: are these tools a catalyst for self‑directed mastery, or a sleek leash that keeps the learner tethered to the cloud?</p>
+            <br>
+            <p>"My goal isn't to become better at asking AI for answers. It's to become better at finding answers on my own."</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
