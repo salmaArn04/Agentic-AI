@@ -25,39 +25,23 @@ Hello! I'm Maya Chen, a journalist at L'Équipe specializing in women's football
 
 Prompt B is better because it provides specific details about the journalist's identity, experience, specialty, publication, and writing style. As a result, the response is more personalized, realistic, and relevant than Prompt A, which gives only a general introduction.
 
+---
+
 ## Title Prompts
 
-**Event Description:**
+**My event:**
 
 As a university graduate learning programming, I have started using different AI tools to support my learning journey. Instead of relying on them to generate code or provide ready-made answers, I use them to understand programming concepts, break down complex problems, and learn how different solutions work. Using multiple AI tools allows me to compare explanations and explore different approaches to the same problem. This experience raises an important question: Are AI tools helping students become better independent learners, or making them too dependent on technology?
 
-**Prompt 1:**
-
-Give me a title for an article about how I use different AI tools to understand programming concepts, solve problems, and become a better independent learner.
-
-**Result:**
+**Prompt 1 result:**
 
 Learning to Code with AI: Using Smart Tools to Build Problem-Solving Skills and Independent Learning
 
-**Prompt 2:**
-
-You are Anne, a technology journalist at WIRED with five years of experience covering artificial intelligence and emerging technologies. Your writing style is informative, analytical, and engaging.
-
-Write a punchy title for an article about how I use different AI tools to understand programming concepts, solve problems, and become a better independent learner.
-
-**Result:**
+**Prompt 2 result:**
 
 Beyond the Code: How AI Is Transforming the Way I Learn, Think, and Solve Problems
 
-**Prompt 3:**
-
-You are Anne, a technology journalist at WIRED with five years of experience covering artificial intelligence and emerging technologies. Your writing style is informative, analytical, and engaging.
-
-Give me 5 title options for the same story about how I use different AI tools to understand programming concepts, solve problems, and become a better independent learner.
-
-For each title, explain in one sentence why it works.
-
-**Results:**
+**Prompt 3 result:**
 
 1. Beyond the Code: How AI Is Changing the Way I Learn Programming
 
@@ -83,19 +67,6 @@ For each title, explain in one sentence why it works.
 
 I would make the titles more specific by highlighting the use of multiple AI tools rather than AI in general. I would also focus more on the balance between using AI for guidance and developing independent problem-solving skills.
 
-**Result displayed in index.html:**
-
-**Title:**
-When AI Becomes a Tutor: Are Graduate Coders Learning to Think or to Click?
-
-**Introduction:**
-
-A fresh-out-of-college programmer has turned to a suite of AI assistants not as shortcut generators, but as interactive study guides—dissecting concepts, deconstructing problems, and juxtaposing multiple explanations. This self-directed experiment spotlights a growing tension in higher-ed tech curricula: does the constant presence of intelligent code-helpers cultivate deeper, independent reasoning, or does it tether learners to a digital crutch? The answer may hinge on how students balance the allure of instant insight with the discipline of grappling with ambiguity on their own.
-
-**What surprised me:**
-
-I was surprised that the Python code could send my prompts to the AI and automatically generate an HTML page with the result. I also learned that the browser does not generate the content; it simply displays the result created by the code.
-
 ---
 
 ## API Prompts
@@ -116,10 +87,6 @@ As a university graduate learning programming, I have started using different AI
 Write one punchy and engaging title followed by a three-sentence introduction. Use an informative, analytical, and engaging journalistic style that matches Anne's persona at WIRED. Keep the content accurate and based only on the event described above.
 ```
 
-**Difference between the prompts:**
-
-The SYSTEM_PROMPT defines the AI's role and writing style, while the USER_PROMPT describes the specific event and the task the AI needs to complete.
-
 **Result displayed in index.html:**
 
 **Title:**
@@ -137,7 +104,7 @@ I was surprised that the Python code could send my prompts to the AI and automat
 
 ## Full Article Prompt
 
-### Serious Version Prompt
+**Serious version prompt:**
 
 Here is the personal experience I want you to cover:
 
@@ -165,7 +132,7 @@ Writing style:
 Informative, analytical, and engaging. Match Anne's technology journalist persona at WIRED.
 Tone: serious and professional.
 
-### Satirical Version Prompt
+**Satirical version prompt:**
 
 Here is the same personal experience, to be rewritten as dry, deadpan satire:
 
@@ -194,13 +161,13 @@ Use subtle, intelligent, dry, deadpan humor.
 The satire should come from the framing and wording, not from changing the facts.
 Keep the article readable and journalistic.
 
-### What Changed Between the Two
+**What changed between the two:**
 
 Both prompts describe the same personal experience and require the same article structure. The serious version uses an informative, analytical, and professional journalistic tone, while the satirical version uses subtle, dry humor and irony to present the same experience from a different perspective.
 
 Both prompts include strict factual accuracy rules to prevent the AI from inventing events, people, programming examples, or results. The main difference is the writing style and the way each version presents the central question about AI and independent learning.
 
-### 3 Tips for a Colleague
+**3 tips for a colleague:**
 
 1. Provide clear and detailed context so the AI understands the event and has enough information to write an accurate article.
 2. Define the journalist's persona, writing style, and article structure clearly to get more consistent results.

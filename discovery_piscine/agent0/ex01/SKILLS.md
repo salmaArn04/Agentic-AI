@@ -25,39 +25,23 @@ Hello! I'm Maya Chen, a journalist at L'Équipe specializing in women's football
 
 Prompt B is better because it provides specific details about the journalist's identity, experience, specialty, publication, and writing style. As a result, the response is more personalized, realistic, and relevant than Prompt A, which gives only a general introduction.
 
+---
+
 ## Title Prompts
 
-**Event Description:**
+**My event:**
 
 As a university graduate learning programming, I have started using different AI tools to support my learning journey. Instead of relying on them to generate code or provide ready-made answers, I use them to understand programming concepts, break down complex problems, and learn how different solutions work. Using multiple AI tools allows me to compare explanations and explore different approaches to the same problem. This experience raises an important question: Are AI tools helping students become better independent learners, or making them too dependent on technology?
 
-**Prompt 1:**
-
-Give me a title for an article about how I use different AI tools to understand programming concepts, solve problems, and become a better independent learner.
-
-**Result:**
+**Prompt 1 result:**
 
 Learning to Code with AI: Using Smart Tools to Build Problem-Solving Skills and Independent Learning
 
-**Prompt 2:**
-
-You are Anne, a technology journalist at WIRED with five years of experience covering artificial intelligence and emerging technologies. Your writing style is informative, analytical, and engaging.
-
-Write a punchy title for an article about how I use different AI tools to understand programming concepts, solve problems, and become a better independent learner.
-
-**Result:**
+**Prompt 2 result:**
 
 Beyond the Code: How AI Is Transforming the Way I Learn, Think, and Solve Problems
 
-**Prompt 3:**
-
-You are Anne, a technology journalist at WIRED with five years of experience covering artificial intelligence and emerging technologies. Your writing style is informative, analytical, and engaging.
-
-Give me 5 title options for the same story about how I use different AI tools to understand programming concepts, solve problems, and become a better independent learner.
-
-For each title, explain in one sentence why it works.
-
-**Results:**
+**Prompt 3 result:**
 
 1. Beyond the Code: How AI Is Changing the Way I Learn Programming
 
