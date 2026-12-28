@@ -31,6 +31,33 @@ Best regards,
 
 ---
 
+## Reading the Room
+
+### Step 2 — Without System Prompt
+
+**Subject:** Your Q3 audit and patient records
+
+Hi Sophie,
+I understand MediCare Solutions is looking for a solution before its Q3 audit.
+With paper-based patient records and no centralized data system, the manual workload must be heavy.
+Would you be open to a short conversation about what you need in place before then?
+Best regards,
+
+### Step 2 — With System Prompt
+
+**Subject:** Patient data at MediCare Solutions before your Q3 audit
+
+Hi Sophie,
+I understand MediCare Solutions is currently working with Excel and paper-based patient records.
+Without a centralized patient data system, that can mean a heavy manual workload for your team.
+As you look for a solution before your Q3 audit, I'd like to hear what you need it to do.
+Would you be open to a short call to talk it through?
+
+Best regards,
+[Your name]
+
+---
+
 ## First Email
 
 **SYSTEM_PROMPT:**
